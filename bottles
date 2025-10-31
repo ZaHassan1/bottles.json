@@ -1,0 +1,106 @@
+{
+  "status": true,
+  "message": "successfully fetched all bottle data with brand info",
+  "bottles": [
+    {
+      "id": 1,
+      "name": "AquaPure Water Bottle",
+      "brand": "HydraMax",
+      "type": "Reusable",
+      "capacity_ml": 750,
+      "price_usd": 12.99,
+      "material": "Stainless Steel",
+      "image_url": "https://example.com/images/aquapure.jpg"
+    },
+    {
+      "id": 2,
+      "name": "EcoGlass Classic",
+      "brand": "EcoWave",
+      "type": "Glass Bottle",
+      "capacity_ml": 500,
+      "price_usd": 9.49,
+      "material": "Glass",
+      "image_url": "https://example.com/images/ecoglass.jpg"
+    },
+    {
+      "id": 3,
+      "name": "HydroBoost Sport",
+      "brand": "FitFuel",
+      "type": "Sports Bottle",
+      "capacity_ml": 1000,
+      "price_usd": 15.99,
+      "material": "Plastic (BPA Free)",
+      "image_url": "https://example.com/images/hydroboost.jpg"
+    },
+    {
+      "id": 4,
+      "name": "ChillMate Thermo",
+      "brand": "Frostix",
+      "type": "Insulated Bottle",
+      "capacity_ml": 600,
+      "price_usd": 19.99,
+      "material": "Metal",
+      "image_url": "https://example.com/images/chillmate.jpg"
+    },
+    {
+      "id": 5,
+      "name": "SleekSip Travel",
+      "brand": "NomadGear",
+      "type": "Travel Bottle",
+      "capacity_ml": 850,
+      "price_usd": 14.50,
+      "material": "Stainless Steel",
+      "image_url": "https://example.com/images/sleeksip.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Crystal Hydration",
+      "brand": "Glassify",
+      "type": "Glass Bottle",
+      "capacity_ml": 650,
+      "price_usd": 11.25,
+      "material": "Glass",
+      "image_url": "https://example.com/images/crystalhydration.jpg"
+    },
+    {
+      "id": 7,
+      "name": "EcoMate Bamboo",
+      "brand": "GreenHydro",
+      "type": "Eco-Friendly Bottle",
+      "capacity_ml": 700,
+      "price_usd": 17.80,
+      "material": "Bamboo & Stainless Steel",
+      "image_url": "https://example.com/images/ecomate.jpg"
+    },
+    {
+      "id": 8,
+      "name": "QuickSip Kids",
+      "brand": "KidoSip",
+      "type": "Kids Bottle",
+      "capacity_ml": 400,
+      "price_usd": 8.75,
+      "material": "Plastic (BPA Free)",
+      "image_url": "https://example.com/images/quicksip.jpg"
+    },
+    {
+      "id": 9,
+      "name": "FrostFlow Flask",
+      "brand": "ThermoPeak",
+      "type": "Thermal Bottle",
+      "capacity_ml": 900,
+      "price_usd": 22.99,
+      "material": "Insulated Metal",
+      "image_url": "https://example.com/images/frostflow.jpg"
+    },
+    {
+      "id": 10,
+      "name": "PureDrop Mini",
+      "brand": "HydroTiny",
+      "type": "Compact Bottle",
+      "capacity_ml": 350,
+      "price_usd": 6.99,
+      "material": "Plastic",
+      "image_url": "https://example.com/images/puredrop.jpg"
+    }
+  ]
+}
